@@ -1,0 +1,20 @@
+{
+  "users": {
+    "valid": {
+      "email": "testuser@example.com",
+      "password": "Test@1234"
+    },
+    "admin": {
+      "email": "admin@example.com",
+      "password": "Admin@5678"
+    },
+    "invalid": {
+      "email": "wrong@example.com",
+      "password": "wrongpass"
+    },
+    "lockedOut": {
+      "email": "locked@example.com",
+      "password": "Test@1234"
+    }
+  }
+}

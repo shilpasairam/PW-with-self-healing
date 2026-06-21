@@ -1,0 +1,43 @@
+{
+  "name": "playwright-ai-agent",
+  "version": "1.0.0",
+  "description": "Playwright AI Agent – Test Planner, Generator, Fixer & Self-Healer powered by OpenAI / Gemini",
+  "private": true,
+  "scripts": {
+    "pw:test": "playwright test",
+    "pw:test:headed": "playwright test --headed",
+    "pw:test:ui": "playwright test --ui",
+    "pw:report": "playwright show-report",
+    "pw:codegen": "playwright codegen",
+    "agent": "ts-node -r dotenv/config agent/cli.ts",
+    "agent:plan": "ts-node -r dotenv/config agent/cli.ts --mode plan",
+    "agent:generate": "ts-node -r dotenv/config agent/cli.ts --mode generate",
+    "agent:fix": "ts-node -r dotenv/config agent/cli.ts --mode fix",
+    "agent:heal": "ts-node -r dotenv/config agent/cli.ts --mode heal",
+    "agent:build": "tsc -p tsconfig.agent.json",
+    "agent:start": "node -r dotenv/config dist/agent/cli.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext .ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.7.2",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.5",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^8.2.6",
+    "openai": "^4.52.0",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.14.10",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.7.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.3"
+  }
+}
